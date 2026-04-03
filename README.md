@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hello World 👋, my name is Matheus Ventura</h1>
 
-<!--
-**usrvnts/usrvnts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+I'm 20 years old and currently pursuing a degree in <strong>Software Engineering</strong>,<br>
+focusing my studies toward becoming a <strong>Data Engineer</strong>.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies I'm Currently Studying
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="50"/>
+</p>
+
+<p align="center">
+  <strong>Python • SQL • Git • Linux</strong>
+</p>
+
+---
+
+## 📌 Featured Repositories
+
+- [projetos-faculdade](https://github.com/usrvnts/projetos-faculdade)  
+- [projetos-faculdade](https://github.com/usrvnts/projetos-faculdade)
