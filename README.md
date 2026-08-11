@@ -1,28 +1,80 @@
-<h1 align="center">Hello World 👋, my name is Matheus Ventura</h1>
+<div align="center">
 
-<p align="center">
-I'm 20 years old and currently pursuing a degree in <strong>Software Engineering</strong>,<br>
-focusing my studies toward becoming a <strong>Data Engineer</strong>.
-</p>
+# Matheus Ventura
 
----
+`Software Engineering` · `Data Engineering`
 
-## 🛠️ Technologies I'm Currently Studying
+<code>Python</code> · <code>SQL</code> · <code>PostgreSQL</code> · <code>Spark</code> · <code>Databricks</code> · <code>AWS</code> · <code>Airflow</code> · <code>Kafka</code> · <code>dbt</code> · <code>Git</code> · <code>Linux</code>
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="50"/>
-</p>
+</div>
 
-<p align="center">
-  <strong>Python • SQL • Git • Linux</strong>
-</p>
+<br>
 
----
+```text
+╭─ ●  ●  ● ───────────────────── matheus@data — bash ────────────╮
+│                                                                 │
+│  matheus@data:~$ whoami                                         │
+│                                                                 │
+│  Matheus Ventura                                                │
+│  20 years old                                                   │
+│  Software Engineering student                                   │
+│  Focused on Data Engineering                                    │
+│                                                                 │
+╰─────────────────────────────────────────────────────────────────╯
+```
 
-## 📌 Featured Repositories
+## ~/about
 
-- [projetos-faculdade](https://github.com/usrvnts/projetos-faculdade)  
-- [projetos-faculdade](https://github.com/usrvnts/projetos-faculdade)
+```text
+matheus@data:~$ cat education.txt
+
+Software Engineering     Estácio
+Data Engineering         DataCamp
+Independent studies      Courses · Technical books · Projects
+```
+
+I'm currently strengthening my foundations in **Python, SQL and PostgreSQL**, while gradually moving into the technologies that make up modern data engineering environments.
+
+Alongside my **Software Engineering degree at Estácio**, I study Data Engineering through **DataCamp**, independent courses, technical books and practical projects.
+
+My current studies are expanding into distributed processing, orchestration, cloud infrastructure, streaming and data transformation with tools such as **Spark, Databricks, AWS, Airflow, Kafka and dbt**.
+
+<br>
+
+## ~/tools
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="44" alt="Python"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="44" alt="PostgreSQL"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="44" alt="Apache Spark"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="44" alt="Apache Kafka"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" height="44" alt="Apache Airflow"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="44" alt="AWS"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="44" alt="Git"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="44" alt="Linux"/>
+
+</div>
+
+<br>
+
+## ~/projects
+
+```text
+matheus@data:~/projects$ ls
+
+projetos-faculdade/
+```
+
+### projetos-faculdade
+
+Academic projects, exercises and coursework developed throughout my **Software Engineering** degree.
+
+→ [github.com/usrvnts/projetos-faculdade](https://github.com/usrvnts/projetos-faculdade)
